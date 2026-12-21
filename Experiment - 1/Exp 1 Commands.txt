@@ -1,0 +1,106 @@
+OPERATING SYSTEMS LAB EXPERIMENT 1: LINUX COMMANDS AND FILE SYSTEM
+NAVIGATION
+
+Purpose This file records the Linux commands executed during Practical
+Session 1, with a short explanation and examples.
+
+1.  DIRECTORY NAVIGATION
+
+pwd Displays the present working directory.
+
+ls Lists files and directories in the current directory.
+
+ls -l Displays a detailed listing, including permissions, ownership,
+size and modification time.
+
+2.  FILE AND DIRECTORY OPERATIONS
+
+mkdir TestFolder Creates a directory named TestFolder.
+
+touch file1.txt Creates an empty file named file1.txt if it does not
+already exist.
+
+echo “Operating Systems Lab” > file1.txt Writes text to file1.txt. The >
+operator creates the file or overwrites its existing contents.
+
+cp file1.txt file2.txt Copies file1.txt to file2.txt.
+
+cat file1.txt Displays the contents of file1.txt.
+
+cat file2.txt Displays the contents of the copied file.
+
+mv file2.txt renamed.txt Renames file2.txt to renamed.txt.
+
+rm renamed.txt Deletes the file renamed.txt.
+
+rmdir TestFolder Removes the empty directory TestFolder.
+
+3.  FILE VIEWING COMMANDS
+
+cat file1.txt Displays the complete contents of a file.
+
+more file1.txt Displays file contents one screen at a time. Press q to
+quit.
+
+head file1.txt Displays the first 10 lines by default.
+
+tail file1.txt Displays the last 10 lines by default.
+
+4.  SYSTEM INFORMATION COMMANDS
+
+date Displays the current date and time.
+
+cal Displays the calendar.
+
+who Displays users currently logged in.
+
+whoami Displays the current username.
+
+5.  MISCELLANEOUS COMMANDS
+
+echo “Welcome to Operating Systems Lab” Displays the specified text in
+the terminal.
+
+history Displays the command history for the current shell.
+
+wc -l file1.txt Counts the number of lines in file1.txt.
+
+sort file1.txt Sorts the lines in a file and displays the result.
+
+6.  SEARCH COMMANDS
+
+grep “Operating” file1.txt Searches for the word Operating in file1.txt
+and displays matching lines.
+
+find . -name “file1.txt” Searches for file1.txt in the current directory
+and its subdirectories.
+
+7.  OUTPUT REDIRECTION
+
+echo “Linux Operating System” > output.txt Writes text to output.txt,
+replacing existing contents.
+
+cat output.txt Displays the contents of output.txt.
+
+echo “Shell scripting practice” >> output.txt Appends text to output.txt
+without removing existing contents.
+
+cat output.txt Displays the updated contents.
+
+8.  PIPES
+
+ls -l | grep “.txt” Passes the detailed directory listing to grep, which
+filters matching lines.
+
+The pipe symbol (|) sends the output of one command as input to another
+command.
+
+9.  MANUAL COMMAND
+
+man ls Displays the manual page for the ls command. Press q to exit.
+
+NOTES - Commands were executed in the Ubuntu terminal. - File and
+directory names are case-sensitive. - The > operator overwrites file
+contents; >> appends to existing contents. - The | operator connects
+commands by passing output from one command to the next. - Output can
+vary depending on the system and current directory.
