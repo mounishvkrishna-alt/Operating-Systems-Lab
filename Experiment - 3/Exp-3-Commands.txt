@@ -1,0 +1,52 @@
+OPERATING SYSTEMS LAB
+EXPERIMENT 3 – SYSTEM CALLS
+
+TASK 1: PROCESS SYSTEM CALLS
+
+The process_calls.py program demonstrates process-related system calls through Python's os module.
+
+System calls/functions demonstrated:
+- os.fork() – creates a child process.
+- os.getpid() – returns the process ID of the current process.
+- os.getppid() – returns the parent process ID.
+- os.execlp() – replaces the child process with the requested command (ls).
+- os.wait() – makes the parent wait for the child process to finish.
+
+Run the program:
+python3 process_calls.py
+
+TASK 2: FILE I/O SYSTEM CALLS
+
+The file_copy.py program demonstrates low-level file operations through Python's os module.
+
+System calls/functions demonstrated:
+- os.open() – opens or creates a file and returns a file descriptor.
+- os.read() – reads data from a file descriptor.
+- os.write() – writes data to a file descriptor.
+- os.close() – closes an open file descriptor.
+
+Run the program:
+python3 file_copy.py
+
+Verify the source and destination files:
+ls -l source.txt destination.txt
+
+Display the copied content:
+cat destination.txt
+
+Compare the files:
+cmp source.txt destination.txt
+
+Check the exit status of cmp:
+echo $?
+
+An exit status of 0 indicates that the files are identical.
+
+PROGRAM FILES
+
+1. process_calls.py – demonstrates process creation, process identification, execution and waiting.
+2. file_copy.py – creates a source file, reads its contents and writes the same contents into a destination file.
+
+Note: The actual Python source code for both programs is maintained in the separate .py files uploaded with this experiment.
+
+END OF EXPERIMENT 3 COMMAND NOTES
