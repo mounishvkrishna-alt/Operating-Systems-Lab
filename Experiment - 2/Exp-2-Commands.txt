@@ -1,0 +1,117 @@
+OPERATING SYSTEMS LAB
+EXPERIMENT 2 – FILE PERMISSIONS, PROCESS COMMANDS AND SHELL SCRIPTING
+
+1. FILE PERMISSIONS
+
+View file permissions:
+ls -l
+
+Change permissions using octal notation:
+chmod 755 permission.txt
+chmod 644 permission.txt
+
+Change file ownership (requires suitable privileges and a filesystem that supports Linux ownership):
+sudo chown username:groupname permission.txt
+
+Display the current permission mask:
+umask
+umask -S
+
+Create sample files and directories to observe default permissions:
+touch sample1.txt
+mkdir Folder1
+
+Set the umask to 022 and create another sample:
+umask 022
+touch sample2.txt
+mkdir Folder2
+
+Set the umask to 077 and create another sample:
+umask 077
+touch sample3.txt
+mkdir Folder3
+
+Restore the usual umask:
+umask 022
+
+Note: The practical files were stored on an exFAT USB drive. exFAT does not support normal Linux ownership and permission metadata, so chmod/chown changes may not behave as they do on a native Linux filesystem.
+
+2. PROCESS MANAGEMENT
+
+Display running processes:
+ps
+
+Display detailed process information:
+ps -ef
+
+View processes interactively:
+top
+(Press q to quit.)
+
+Run a process in the background:
+sleep 300 &
+
+Find the process and its PID:
+ps
+
+Terminate a process using its PID:
+kill PID
+
+Replace PID with the actual process ID shown on your system.
+
+3. JOB CONTROL
+
+Start a foreground process:
+sleep 300
+
+Suspend it:
+Press Ctrl+Z
+
+List jobs:
+jobs
+
+Resume job 1 in the background:
+bg %1
+
+Bring job 1 to the foreground:
+fg %1
+
+Terminate the foreground process:
+Press Ctrl+C
+
+4. SHELL SCRIPTING
+
+Create and edit a script:
+nano hello.sh
+
+Make a script executable:
+chmod +x hello.sh
+
+Run a script:
+./hello.sh
+
+The following scripts were practised:
+- hello.sh – displays messages.
+- variables.sh – declares and displays variables.
+- check.sh – demonstrates an if/else condition.
+- loop.sh – demonstrates a for loop.
+- file_management.sh – automates copying .txt files from Source to Backup.
+
+5. FILE-MANAGEMENT AUTOMATION
+
+Create a source directory:
+mkdir -p Source
+
+Create sample files:
+touch Source/file1.txt Source/file2.txt Source/file3.txt Source/file4.csv
+
+Run the file-management script:
+./file_management.sh
+
+Verify the copied files:
+ls Backup
+ls Source
+
+The script checks for text files in Source, copies them into Backup, and reports the number of files copied.
+
+END OF EXPERIMENT 2 COMMAND NOTES
